@@ -1,0 +1,55 @@
+AI Math for AI Engineering — Interactive Visual Lab
+====================================================
+
+QUICK START
+-----------
+1. Open a terminal in this folder (ai_math_lab)
+2. Run:
+   C:\Users\asd-a\AppData\Local\Python\pythoncore-3.14-64\Scripts\streamlit.exe run app.py
+
+   Or if streamlit is on your PATH:
+   streamlit run app.py
+
+3. The app opens at http://localhost:8501 in your browser.
+
+
+INSTALL DEPENDENCIES (first time only)
+---------------------------------------
+  C:\Users\asd-a\AppData\Local\Python\bin\python.exe -m pip install -r requirements.txt
+
+
+FOLDER STRUCTURE
+----------------
+ai_math_lab/
+├── app.py                  ← Home page (run this)
+├── requirements.txt        ← Package list
+├── .streamlit/
+│   └── config.toml         ← Dark theme config
+└── pages/
+    ├── 1_Calculus.py          ← Derivatives, gradient descent
+    ├── 2_Linear_Algebra.py    ← Vectors, matrices, embeddings
+    ├── 3_Probability.py       ← Distributions, softmax, simulation
+    ├── 4_Statistics.py        ← Data exploration, regression
+    ├── 5_Mini_AI_Lab.py       ← 4 combined AI demos
+    ├── 6_How_Together.py      ← Full AI pipeline walkthrough
+    └── 7_Practice_Mode.py     ← Quiz & code challenges
+
+
+DEPLOY TO STREAMLIT CLOUD (free, public URL)
+---------------------------------------------
+1. Push this folder to a GitHub repo
+2. Go to https://share.streamlit.io
+3. Click "New app" → select your repo → set "Main file path" to app.py
+4. Click Deploy → get a public URL!
+
+
+PAGES SUMMARY
+-------------
+Home        — Why math matters for AI, visual roadmap
+Calculus    — Derivatives, tangent lines, gradient descent lab
+Lin Algebra — 2D vector visualizer, matrix transformations, cosine similarity
+Probability — Distribution explorer, simulation, softmax/temperature lab
+Statistics  — Data explorer, outlier effects, overfitting/underfitting lab
+Mini AI Lab — Linear regression trainer, neural net, similarity search, classification
+How Together— Complete pipeline: how all 4 connect in one training step
+Practice    — 32 questions: multiple choice, visual challenges, code prediction
